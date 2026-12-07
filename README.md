@@ -4,7 +4,7 @@
 
 # azure-resource-group-module
 
-**Azure Resource Group Terraform module — parameterised, azurerm 4.x, CI-validated.**
+**Azure Resource Group Terraform module — parameterised, azurerm 5.x, CI-validated.**
 
 [![CI](https://github.com/AIRCLOUD-PL/azure-resource-group-module/actions/workflows/ci.yml/badge.svg)](https://github.com/AIRCLOUD-PL/azure-resource-group-module/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -25,7 +25,7 @@ Pin the module to a release tag:
 
 ```hcl
 module "resource_group" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-resource-group-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-resource-group-module.git?ref=v2.0.0"
 
   # required inputs
   location = "..."
@@ -37,7 +37,7 @@ All inputs and outputs are listed in the generated reference below ([Inputs](#in
 
 ```hcl
 module "resource_group" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-resource-group-module.git?ref=v1.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-resource-group-module.git?ref=v2.0.0"
 
   name     = "rg-my-project-prod"
   location = "East US 2"
@@ -80,15 +80,15 @@ This module is licensed under the MIT License. See [LICENSE](LICENSE) for detail
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.0 |
-| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | ~> 4.0 |
+| <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | ~> 5.0 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
-| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | 4.81.0 |
+| ---- | ------- |
+| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | ~> 5.0 |
 
 ## Modules
 
@@ -97,7 +97,7 @@ No modules.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [azurerm_management_lock.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/management_lock) | resource |
 | [azurerm_policy_definition.resource_group_location](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/policy_definition) | resource |
 | [azurerm_policy_definition.resource_group_naming](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/policy_definition) | resource |
@@ -108,7 +108,7 @@ No modules.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_approved_locations"></a> [approved\_locations](#input\_approved\_locations) | List of approved Azure locations for resource groups | `list(string)` | <pre>[<br/>  "East US",<br/>  "West Europe",<br/>  "Southeast Asia"<br/>]</pre> | no |
 | <a name="input_create_custom_policies"></a> [create\_custom\_policies](#input\_create\_custom\_policies) | Create custom Azure Policy definitions for resource groups | `bool` | `false` | no |
 | <a name="input_create_resource_group"></a> [create\_resource\_group](#input\_create\_resource\_group) | Whether to create the resource group | `bool` | `true` | no |
@@ -121,7 +121,7 @@ No modules.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_id"></a> [id](#output\_id) | The ID of the resource group |
 | <a name="output_location"></a> [location](#output\_location) | The location of the resource group |
 | <a name="output_name"></a> [name](#output\_name) | The name of the resource group |
